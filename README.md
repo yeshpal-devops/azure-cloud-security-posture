@@ -1,7 +1,10 @@
 # Automated Azure Cloud Security Posture Management
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Azure Security Posture — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/azure-cloud-security-posture)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 Offline policy evaluation of a sanitized Azure Resource Graph-style JSON inventory. The program reports pass, fail and unknown separately. Missing evidence is not treated as safe.
 
@@ -25,6 +28,8 @@ Next: read-only managed-identity collector, policy exemptions, change detection,
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `audit.py`
 - `sample-inventory.json`
 - `test_audit.py`
